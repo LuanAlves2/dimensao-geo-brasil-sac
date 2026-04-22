@@ -1,0 +1,34 @@
+# Cache de coordenadas (gerado pelo script)
+coordenadas_municipios.json
+
+# Arquivos Excel gerados (output do script)
+DIMENSAO_GEO_BRASIL_SAC.xlsx
+DIMENSAO_GEO_BRASIL_AREA_SAC.xlsx
+
+# Documentacao PDF grande (51MB)
+DOCUMENTACAO_SAP_ANALYTICS_CLOUD.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code
+.claude/
